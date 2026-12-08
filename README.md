@@ -1,4 +1,4 @@
-# Lợi Lợi さん — Website giáo viên tiếng Nhật
+# Lợi 先生 — Website giáo viên tiếng Nhật
 
 Website một trang, 3 ngôn ngữ (Tiếng Việt / English / 日本語), chạy trực tiếp trên Vercel, không cần build.
 
