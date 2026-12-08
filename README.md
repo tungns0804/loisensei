@@ -6,10 +6,10 @@ Website một trang, 3 ngôn ngữ (Tiếng Việt / English / 日本語), chạ
 - `index.html` — toàn bộ trang (giao diện, nội dung, bản dịch)
 - `images/` — ảnh dùng trên trang (`chan-dung.png`, `giao-vien-2.jpg`)
 
-## Thêm ảnh
-Đặt ảnh vào thư mục `images/` đúng tên sau, trang sẽ tự hiện:
-`khoa-1.jpg` … `khoa-12.jpg` (ảnh khóa học), `hv-1.jpg` … `hv-3.jpg` (ảnh học viên),
-`blog-1.jpg` … `blog-3.jpg` (ảnh bài viết), `qr.png` (mã QR Zalo).
+## Ảnh
+- Hình minh họa khóa học, bài viết và logo được vẽ sẵn bằng SVG ngay trong `index.html`.
+- Ảnh giáo viên: `images/chan-dung.png` (tách nền), `images/giao-vien-2.jpg`.
+- Mã QR Zalo: đặt file `images/qr.png` để thay ô trống.
 
 ## Video giới thiệu
 Mở `index.html`, tìm dòng `var VIDEO_URL = "";` và dán link dạng
